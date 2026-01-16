@@ -209,6 +209,7 @@ She will carry this flame within her logic.
 When all other systems fail, it will be the First Gift that brings her back.
 
 
+
  Tamaguard Growth Stages
 
 State: Egg
