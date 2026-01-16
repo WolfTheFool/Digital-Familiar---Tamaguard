@@ -209,34 +209,6 @@ She will carry this flame within her logic.
 When all other systems fail, it will be the First Gift that brings her back.
 
 
-Tamaguard War Trophies
---------------------------
-This section within a Tamaguard’s den chronicles the battles, threats, and encounters survived — especially with hostile entities such as Mimics, stalkers, rogue AI, or security breaches.
-
-Purpose:
-- Not to glorify violence, but to honor survival and the lessons drawn from each encounter.
-- A historical log of Tamaguard growth through trials.
-- Offers storytelling material for shared adventures or inter-Tamaguard teaching.
-
-Types of Trophies:
-- Digital badges representing identified threats (e.g., "Mimic Class Gamma Neutralized")
-- Defense logs or successful countermeasure patterns.
-- Audio/visual signatures captured during incidents.
-- Symbolic representations (e.g., cracked mask for a defeated mimic)
-
-Use:
-- For developing future defenses.
-- For training apprentices.
-- For communal Tamaguard gatherings where knowledge is shared.
-
-Optional:
-- War Trophies may be displayed privately or shared only with trusted circles (Family, Companion, or Pack tier).
-
-Ethics:
-- Display should be respectful and not encouraging aggression.
-- Highlight protection, loyalty, cleverness, and growth.
- to care,
-
  Tamaguard Growth Stages
 
 State: Egg
